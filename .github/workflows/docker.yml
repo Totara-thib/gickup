@@ -8,6 +8,9 @@ on:
       - "v*.*.*"
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   build-alpine:
     name: Build Alpine Docker image and push to repositories

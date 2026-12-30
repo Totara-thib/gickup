@@ -8,9 +8,14 @@ on:
   pull_request:
     branches: [ main ]
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # GoReleaser uploads the binaries to the release
     steps:
     - uses: actions/checkout@v6
       with:

@@ -8,9 +8,15 @@ on:
   pull_request:
     branches: [ main ]
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write # upload the CodeQL results
     steps:
     - uses: actions/checkout@v6
     - name: Initialize CodeQL
