@@ -146,6 +146,12 @@ docker build --target rootless -t gickup:rootless .
 docker build -f Dockerfile.ubuntu --target rootless -t gickup:ubuntu-rootless .
 ```
 
+## Change a GitHub Actions workflow
+
+The workflows run the action versions recorded in `.github/workflows/actions.lock`.
+After adding an action or changing a `uses:` line, run `gh actions-lock` and commit the file with the change.
+Install the command once with `gh extension install github/gh-actions-lock`.
+
 ## Questions?
 
 If anything is unclear or you have a great idea for the project, feel free to open a discussion about it.
