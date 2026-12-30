@@ -32,6 +32,7 @@ jobs:
         with:
           path: go/src/github.com/cooperspencer/gickup
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Cache Go modules
         uses: actions/cache@v5
